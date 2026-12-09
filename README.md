@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Niharika – aka WebMonk 👩‍💻
+# 👋 Hey, I'm Niharika – aka CEO of Monk'sWeb 👩‍💻
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=61DAFB&center=true&vCenter=true&width=650&lines=Frontend+Engineer+%7C+Monk's+Web;React+%7C+Next.js+%7C+TypeScript;Building+scalable+web+applications;Performance+%7C+Architecture+%7C+DX;Exploring+AI-powered+interfaces" alt="Typing SVG" />
